@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, D:/dev_2025_local/learning-vhdl/registradores/reg1/REG_GEN.vhd
+source_file = 1, D:/dev_2025_local/learning-vhdl/registradores/reg1/Waveform.vwf
+source_file = 1, D:/dev_2025_local/learning-vhdl/registradores/reg1/db/REG_GEN.cbx.xml
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/prmtvs_b.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/prmtvs_p.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/timing_b.vhd
+source_file = 1, c:/altera/13.0sp1/quartus/libraries/vhdl/ieee/timing_p.vhd
+design_name = REG_GEN
+instance = comp, \LD~input , LD~input, REG_GEN, 1
+instance = comp, \S[0]~output , S[0]~output, REG_GEN, 1
+instance = comp, \clock~input , clock~input, REG_GEN, 1
+instance = comp, \A[0]~input , A[0]~input, REG_GEN, 1
+instance = comp, \MS[0]~0 , MS[0]~0, REG_GEN, 1
+instance = comp, \CL~input , CL~input, REG_GEN, 1
+instance = comp, \MS[0] , MS[0], REG_GEN, 1

@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dD:\dev_2025_local\learning-vhdl\registradores\reg1\simulation\qsim
+vREG_GEN
+Z1 I6<cF?b>WCEmA2JIYn?BOQ3
+Z2 VN8m>UA6;BUMB7P:a;[UNa0
+Z3 dD:\dev_2025_local\learning-vhdl\registradores\reg1\simulation\qsim
+Z4 w1779383402
+Z5 8REG_GEN.vo
+Z6 FREG_GEN.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@r@e@g_@g@e@n
+!i10b 1
+Z10 !s100 kWO4=6Iz>`Pc[j^_ON2PN3
+!s85 0
+Z11 !s108 1779383404.785000
+Z12 !s107 REG_GEN.vo|
+Z13 !s90 -work|work|REG_GEN.vo|
+!s101 -O0
+vREG_GEN_vlg_check_tst
+!i10b 1
+!s100 @nT^YimJiFna5BQ:X6L`C1
+I>kzdoggjn:Ag:kmAOXC8l0
+Vi1LV>;8E0Q?@JL1D4I5Pk2
+R3
+Z14 w1779383398
+Z15 8REG_GEN.vt
+Z16 FREG_GEN.vt
+L0 63
+R7
+r1
+!s85 0
+31
+Z17 !s108 1779383404.913000
+Z18 !s107 REG_GEN.vt|
+Z19 !s90 -work|work|REG_GEN.vt|
+!s101 -O0
+R8
+n@r@e@g_@g@e@n_vlg_check_tst
+vREG_GEN_vlg_sample_tst
+!i10b 1
+!s100 7S;1Km2hBV_[mdRkX3clf2
+I6LjaJ=Bg>l^ML;ffRazIh1
+VYNz@JX0QOVGJT3^?Fdj5b2
+R3
+R14
+R15
+R16
+L0 29
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+n@r@e@g_@g@e@n_vlg_sample_tst
+vREG_GEN_vlg_vec_tst
+!i10b 1
+!s100 g?JWJWh0PBGX:mQgzQ1>i2
+IM5oD;Fbo_ncO?o7elIgld2
+Vdj2cHhbWnVXgZo0NI42no3
+R3
+R14
+R15
+R16
+L0 164
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+n@r@e@g_@g@e@n_vlg_vec_tst
