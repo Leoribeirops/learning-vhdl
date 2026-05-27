@@ -1,0 +1,143 @@
+|BANCO_REG_4x4
+clock => REG_GEN:Reg_0.clock
+clock => REG_GEN:Reg_1.clock
+clock => REG_GEN:Reg_2.clock
+clock => REG_GEN:Reg_3.clock
+CL => REG_GEN:Reg_0.CL
+CL => REG_GEN:Reg_1.CL
+CL => REG_GEN:Reg_2.CL
+CL => REG_GEN:Reg_3.CL
+LD => LD0.DATAB
+LD => LD1.DATAB
+LD => LD2.DATAB
+LD => LD3.DATAB
+SEL_WR[0] => Equal0.IN1
+SEL_WR[0] => Equal1.IN1
+SEL_WR[0] => Equal2.IN0
+SEL_WR[0] => Equal3.IN1
+SEL_WR[1] => Equal0.IN0
+SEL_WR[1] => Equal1.IN0
+SEL_WR[1] => Equal2.IN1
+SEL_WR[1] => Equal3.IN0
+SEL_RD[0] => Mux0.IN1
+SEL_RD[0] => Mux1.IN1
+SEL_RD[0] => Mux2.IN1
+SEL_RD[0] => Mux3.IN1
+SEL_RD[1] => Mux0.IN0
+SEL_RD[1] => Mux1.IN0
+SEL_RD[1] => Mux2.IN0
+SEL_RD[1] => Mux3.IN0
+A[0] => REG_GEN:Reg_0.A[0]
+A[0] => REG_GEN:Reg_1.A[0]
+A[0] => REG_GEN:Reg_2.A[0]
+A[0] => REG_GEN:Reg_3.A[0]
+A[1] => REG_GEN:Reg_0.A[1]
+A[1] => REG_GEN:Reg_1.A[1]
+A[1] => REG_GEN:Reg_2.A[1]
+A[1] => REG_GEN:Reg_3.A[1]
+A[2] => REG_GEN:Reg_0.A[2]
+A[2] => REG_GEN:Reg_1.A[2]
+A[2] => REG_GEN:Reg_2.A[2]
+A[2] => REG_GEN:Reg_3.A[2]
+A[3] => REG_GEN:Reg_0.A[3]
+A[3] => REG_GEN:Reg_1.A[3]
+A[3] => REG_GEN:Reg_2.A[3]
+A[3] => REG_GEN:Reg_3.A[3]
+S[0] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|BANCO_REG_4x4|REG_GEN:Reg_0
+clock => MS[0].CLK
+clock => MS[1].CLK
+clock => MS[2].CLK
+clock => MS[3].CLK
+LD => MS[3].ENA
+LD => MS[2].ENA
+LD => MS[1].ENA
+LD => MS[0].ENA
+CL => MS[0].ACLR
+CL => MS[1].ACLR
+CL => MS[2].ACLR
+CL => MS[3].ACLR
+A[0] => MS[0].DATAIN
+A[1] => MS[1].DATAIN
+A[2] => MS[2].DATAIN
+A[3] => MS[3].DATAIN
+S[0] <= MS[0].DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= MS[1].DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= MS[2].DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= MS[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|BANCO_REG_4x4|REG_GEN:Reg_1
+clock => MS[0].CLK
+clock => MS[1].CLK
+clock => MS[2].CLK
+clock => MS[3].CLK
+LD => MS[3].ENA
+LD => MS[2].ENA
+LD => MS[1].ENA
+LD => MS[0].ENA
+CL => MS[0].ACLR
+CL => MS[1].ACLR
+CL => MS[2].ACLR
+CL => MS[3].ACLR
+A[0] => MS[0].DATAIN
+A[1] => MS[1].DATAIN
+A[2] => MS[2].DATAIN
+A[3] => MS[3].DATAIN
+S[0] <= MS[0].DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= MS[1].DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= MS[2].DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= MS[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|BANCO_REG_4x4|REG_GEN:Reg_2
+clock => MS[0].CLK
+clock => MS[1].CLK
+clock => MS[2].CLK
+clock => MS[3].CLK
+LD => MS[3].ENA
+LD => MS[2].ENA
+LD => MS[1].ENA
+LD => MS[0].ENA
+CL => MS[0].ACLR
+CL => MS[1].ACLR
+CL => MS[2].ACLR
+CL => MS[3].ACLR
+A[0] => MS[0].DATAIN
+A[1] => MS[1].DATAIN
+A[2] => MS[2].DATAIN
+A[3] => MS[3].DATAIN
+S[0] <= MS[0].DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= MS[1].DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= MS[2].DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= MS[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|BANCO_REG_4x4|REG_GEN:Reg_3
+clock => MS[0].CLK
+clock => MS[1].CLK
+clock => MS[2].CLK
+clock => MS[3].CLK
+LD => MS[3].ENA
+LD => MS[2].ENA
+LD => MS[1].ENA
+LD => MS[0].ENA
+CL => MS[0].ACLR
+CL => MS[1].ACLR
+CL => MS[2].ACLR
+CL => MS[3].ACLR
+A[0] => MS[0].DATAIN
+A[1] => MS[1].DATAIN
+A[2] => MS[2].DATAIN
+A[3] => MS[3].DATAIN
+S[0] <= MS[0].DB_MAX_OUTPUT_PORT_TYPE
+S[1] <= MS[1].DB_MAX_OUTPUT_PORT_TYPE
+S[2] <= MS[2].DB_MAX_OUTPUT_PORT_TYPE
+S[3] <= MS[3].DB_MAX_OUTPUT_PORT_TYPE
+
+

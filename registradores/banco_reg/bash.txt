@@ -1,0 +1,3 @@
+powershell -ExecutionPolicy Bypass -File "D:\vhdl\NTT_INTT_approx\compile_all_variants_fixed.ps1"
+
+powershell -ExecutionPolicy Bypass -File "D:\dev_2025_local\learning-vhdl\registradores\banco_reg\compile_all_variants_fixed.ps1"
